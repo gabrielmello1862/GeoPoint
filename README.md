@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/logo.png" alt="Logo do aplicativo PRATO" width="160">
-</p>
-
 <h1 align="center">PRATO — GeoPoint API</h1>
 
 <p align="center">
@@ -24,9 +20,8 @@ A API de geolocalização que sustenta o aplicativo chama-se **GeoPoint**.
 
 ## 4.2. Logo do aplicativo
 
-<p align="center">
-  <img src="docs/logo.png" alt="Logo do aplicativo PRATO" width="200">
-</p>
+<img width="700" height="700" alt="logo" src="https://github.com/user-attachments/assets/ddd67d0d-187a-4fa2-9196-b6d72c6911cc" />
+
 
 ## 4.3. Integrantes do grupo
 
