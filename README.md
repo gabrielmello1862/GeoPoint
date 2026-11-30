@@ -8,7 +8,7 @@
 | | |
 |---|---|
 | Repositório (público) | https://github.com/gabrielmello1862/GeoPoint |
-| API em produção (Render) | [https://URL-DA-API.onrender.com](https://dashboard.render.com/d/dpg-dc2comnlk1mc739ike6g-a) |
+| API em produção (Render) | https://geopoint-0xkw.onrender.com |
 
 ---
 
